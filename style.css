@@ -134,3 +134,66 @@ header {
     top: 0;
     z-index: 1000;
 }
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav ul li {
+        margin: 0;
+    }
+
+    .firstSection {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        min-height: 80vh;
+    }
+
+    .firstSection > div {
+        width: 90%;
+        text-align: center;
+    }
+
+    .leftSection {
+        font-size: 2rem;
+    }
+
+    .rightSection img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .secondSection {
+        width: 90%;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .secondSection h1 {
+        font-size: 28px;
+    }
+
+    .secondSection h2 {
+        font-size: 22px;
+    }
+
+    .secondSection p,
+    .secondSection ul {
+        font-size: 18px;
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
